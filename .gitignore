@@ -1,0 +1,23 @@
+# Gitignore for Node.js projects
+
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Testing
+/coverage/
+/.nyc_output/
+
+# Production
+/build
+/dist
+
+# Miscellaneous
+.DS_Store
+.env
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
